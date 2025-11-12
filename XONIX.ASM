@@ -5,7 +5,7 @@
 ; Legende:
 ; This programm contens three tasks: task_1 moves all balls,
 ; task_2 moves the Face and main_task check the byte "alarm".
-; Here bit 0 - a ball has meeted the Face or "Spuhr",
+; Here bit 0 - a ball has meeted the Face or "Trace",
 ;      bit 1 - the Face has returned to home,
 ;      bit 8 - is setted by cheking from the main_task.
 ;--------------------------------------------------------------------------
@@ -219,28 +219,28 @@ info            db      '   The program XONIX is the demonstration program '
                 db      '           Press any key to play the game...$'
 level           db      'Current level:'
 sublevel        db      'Sublevel:'
-header          db      '    þþþþ       þþþþ   þþþþþ      þþþþ       þþþþ'
-                db      '  þþþþþþ þþþþ       þþþþ',13,10
-                db      '      þþ       þþ   þþ     þþ     þþþ        þþ'
-                db      '     þþ     þþ       þþ',13,10
-                db      '       þþ     þþ   þþ       þþ    þþ þ       þþ'
-                db      '     þþ      þþ     þþ',13,10
-                db      '        þþ   þþ    þþ       þþ    þþ  þ      þþ'
-                db      '     þþ       þþ   þþ',13,10
-                db      '         þþ þþ     þþ       þþ    þþ   þ     þþ'
-                db      '     þþ        þþ þþ',13,10
-                db      '          þþþ      þþ       þþ    þþ    þ    þþ'
-                db      '     þþ         þþþ',13,10
-                db      '         þþ þþ     þþ       þþ    þþ     þ   þþ'
-                db      '     þþ        þþ þþ',13,10
-                db      '        þþ   þþ    þþ       þþ    þþ      þ  þþ'
-                db      '     þþ       þþ   þþ',13,10
-                db      '       þþ     þþ   þþ       þþ    þþ       þ þþ'
-                db      '     þþ      þþ     þþ',13,10
-                db      '      þþ       þþ   þþ     þþ     þþ        þþþ'
-                db      '     þþ     þþ       þþ',13,10
-                db      '    þþþþ       þþþþ   þþþþþ      þþþþ       þþþþ'
-                db      '  þþþþþþ þþþþ       þþþþ',13,10
+header          db      '    Ã¾Ã¾Ã¾Ã¾       Ã¾Ã¾Ã¾Ã¾   Ã¾Ã¾Ã¾Ã¾Ã¾      Ã¾Ã¾Ã¾Ã¾       Ã¾Ã¾Ã¾Ã¾'
+                db      '  Ã¾Ã¾Ã¾Ã¾Ã¾Ã¾ Ã¾Ã¾Ã¾Ã¾       Ã¾Ã¾Ã¾Ã¾',13,10
+                db      '      Ã¾Ã¾       Ã¾Ã¾   Ã¾Ã¾     Ã¾Ã¾     Ã¾Ã¾Ã¾        Ã¾Ã¾'
+                db      '     Ã¾Ã¾     Ã¾Ã¾       Ã¾Ã¾',13,10
+                db      '       Ã¾Ã¾     Ã¾Ã¾   Ã¾Ã¾       Ã¾Ã¾    Ã¾Ã¾ Ã¾       Ã¾Ã¾'
+                db      '     Ã¾Ã¾      Ã¾Ã¾     Ã¾Ã¾',13,10
+                db      '        Ã¾Ã¾   Ã¾Ã¾    Ã¾Ã¾       Ã¾Ã¾    Ã¾Ã¾  Ã¾      Ã¾Ã¾'
+                db      '     Ã¾Ã¾       Ã¾Ã¾   Ã¾Ã¾',13,10
+                db      '         Ã¾Ã¾ Ã¾Ã¾     Ã¾Ã¾       Ã¾Ã¾    Ã¾Ã¾   Ã¾     Ã¾Ã¾'
+                db      '     Ã¾Ã¾        Ã¾Ã¾ Ã¾Ã¾',13,10
+                db      '          Ã¾Ã¾Ã¾      Ã¾Ã¾       Ã¾Ã¾    Ã¾Ã¾    Ã¾    Ã¾Ã¾'
+                db      '     Ã¾Ã¾         Ã¾Ã¾Ã¾',13,10
+                db      '         Ã¾Ã¾ Ã¾Ã¾     Ã¾Ã¾       Ã¾Ã¾    Ã¾Ã¾     Ã¾   Ã¾Ã¾'
+                db      '     Ã¾Ã¾        Ã¾Ã¾ Ã¾Ã¾',13,10
+                db      '        Ã¾Ã¾   Ã¾Ã¾    Ã¾Ã¾       Ã¾Ã¾    Ã¾Ã¾      Ã¾  Ã¾Ã¾'
+                db      '     Ã¾Ã¾       Ã¾Ã¾   Ã¾Ã¾',13,10
+                db      '       Ã¾Ã¾     Ã¾Ã¾   Ã¾Ã¾       Ã¾Ã¾    Ã¾Ã¾       Ã¾ Ã¾Ã¾'
+                db      '     Ã¾Ã¾      Ã¾Ã¾     Ã¾Ã¾',13,10
+                db      '      Ã¾Ã¾       Ã¾Ã¾   Ã¾Ã¾     Ã¾Ã¾     Ã¾Ã¾        Ã¾Ã¾Ã¾'
+                db      '     Ã¾Ã¾     Ã¾Ã¾       Ã¾Ã¾',13,10
+                db      '    Ã¾Ã¾Ã¾Ã¾       Ã¾Ã¾Ã¾Ã¾   Ã¾Ã¾Ã¾Ã¾Ã¾      Ã¾Ã¾Ã¾Ã¾       Ã¾Ã¾Ã¾Ã¾'
+                db      '  Ã¾Ã¾Ã¾Ã¾Ã¾Ã¾ Ã¾Ã¾Ã¾Ã¾       Ã¾Ã¾Ã¾Ã¾',13,10
 ;-------------------------------------------------------------------------
 ;               Variables:                                              --
 ;-------------------------------------------------------------------------
@@ -547,11 +547,11 @@ an1:            test    alarm,10b       ;The Face is at home?
                 jnz     reaction        ;Yes!
                 jmp     main_task1      ;No. Wait for the next alarm.
 reaction:                               ;Reaction by Face's return to home.
-;a)  Convert all the "Spuhr"'s to the frames.
+;a)  Convert all the Traces to the frames.
                 mov     home_face,0             ;Face is at home.
                 mov     bx,640                  ;4th line.
                 mov     cx,1680                 ;Checking 1680 positions.
-r0:             cmp     byte ptr es:[bx],0feh   ;Is there a "Spuhr"?
+r0:             cmp     byte ptr es:[bx],0feh   ;Is there a Trace?
                 jne     r1                      ;No.
                 mov     byte ptr es:[bx],0b2h   ;Else draw a frame element.
 r1:             add     bx,2                    ;Next position.
@@ -696,72 +696,72 @@ write_level     proc    near
                 pop     di dx ax
                 ret
 write_level     endp
-back            proc    near            ;Go back.
-                cmp     cur_sublevel,1  ;Decrement of sublevel?
-                je      b1              ;No.
-                dec     cur_sublevel    ;Yes.
+back            proc    near                    ;Go back.
+                cmp     cur_sublevel,1          ;Decrement of sublevel?
+                je      b1                      ;No.
+                dec     cur_sublevel            ;Yes.
                 jmp     b2
-b1:             cmp     cur_level,2     ;Decrement of level?
-                je      b2              ;No.
-                dec     cur_level       ;Yes. Decrement of level
-                mov     cur_sublevel,3  ;and set sublevel in 3.
-b2:             mov     alarm,0         ;Clear alarm flag,
-                ret                     ;and return.
+b1:             cmp     cur_level,2             ;Decrement of level?
+                je      b2                      ;No.
+                dec     cur_level               ;Yes. Decrement of level
+                mov     cur_sublevel,3          ;and set sublevel in 3.
+b2:             mov     alarm,0                 ;Clear alarm flag,
+                ret                             ;and return.
 back            endp
-coord_init      proc    near            ;Balls' coordinates initialization.
+coord_init      proc    near                    ;Balls' coordinates initialization.
                 push    bx
-                lea     bx,ball01       ;Initialize the first ball.
+                lea     bx,ball01               ;Initialize the first ball.
                 mov     [bx.ball_coord],0502h
                 mov     [bx.direction_row],0ffh
                 mov     [bx.direction_col],1
-                lea     bx,ball02       ;Initialize the second ball.
+                lea     bx,ball02               ;Initialize the second ball.
                 mov     [bx.ball_coord],1120h
                 mov     [bx.direction_row],1h
                 mov     [bx.direction_col],0ffh
-                lea     bx,ball03       ;Initialize the third ball.
+                lea     bx,ball03               ;Initialize the third ball.
                 mov     [bx.ball_coord],1511h
                 mov     [bx.direction_row],1h
                 mov     [bx.direction_col],1h
-                lea     bx,ball04       ;Initialize the 4th ball.
+                lea     bx,ball04               ;Initialize the 4th ball.
                 mov     [bx.ball_coord],0520h
                 mov     [bx.direction_row],0ffh
                 mov     [bx.direction_col],0ffh
-                lea     bx,ball05       ;Initialize the 5th ball.
+                lea     bx,ball05               ;Initialize the 5th ball.
                 mov     [bx.ball_coord],0731h
                 mov     [bx.direction_row],1h
                 mov     [bx.direction_col],0ffh
-                lea     bx,ball06       ;Initialize the 6th ball.
+                lea     bx,ball06               ;Initialize the 6th ball.
                 mov     [bx.ball_coord],0a04h
                 mov     [bx.direction_row],1h
                 mov     [bx.direction_col],0ffh
-                lea     bx,ball07       ;Initialize the 7th ball.
+                lea     bx,ball07               ;Initialize the 7th ball.
                 mov     [bx.ball_coord],0f17h
                 mov     [bx.direction_row],1h
                 mov     [bx.direction_col],1h
-                lea     bx,ball08       ;Initialize the 8th ball.
+                lea     bx,ball08               ;Initialize the 8th ball.
                 mov     [bx.ball_coord],1002h
                 mov     [bx.direction_row],0ffh
                 mov     [bx.direction_col],0ffh
-                lea     bx,ball09       ;Initialize the 9th ball.
+                lea     bx,ball09               ;Initialize the 9th ball.
                 mov     [bx.ball_coord],1030h
                 mov     [bx.direction_row],1h
                 mov     [bx.direction_col],0ffh
-                lea     bx,ball10       ;Initialize the 10th ball.
+                lea     bx,ball10               ;Initialize the 10th ball.
                 mov     [bx.ball_coord],0540h
                 mov     [bx.direction_row],1h
                 mov     [bx.direction_col],0ffh
-                lea     bx,ball11       ;Initialize the 11th ball.
+                lea     bx,ball11               ;Initialize the 11th ball.
                 mov     [bx.ball_coord],100fh
                 mov     [bx.direction_row],1h
                 mov     [bx.direction_col],1h
-                lea     bx,ball12       ;Initialize the last ball.
+                lea     bx,ball12               ;Initialize the last ball.
                 mov     [bx.ball_coord],1227h
                 mov     [bx.direction_row],0ffh
                 mov     [bx.direction_col],0ffh
                 pop     bx
                 ret
 coord_init      endp
-init_ball       proc    near            ;How many balls are there?
+init_ball       proc    near                    ;How many balls are there?
 ;Clear all the balls.
                 push    bx cx
                 mov     cx,12
@@ -770,7 +770,7 @@ ib1:            mov     [bx.present_ball],0
                 add     bx,5
                 loop    ib1
 ;Set the balls.
-                mov     cl,cur_level    ;Get the answer.
+                mov     cl,cur_level            ;Get the answer.
                 mov     ch,0
                 lea     bx,ball01
 ib2:            mov     [bx.present_ball],1;Enable a ball.
@@ -936,16 +936,16 @@ coordinate      proc    near
 ;to the stack. Output: position in the video memory.
                 enter   0,0
                 push    ax dx
-                mov     ax,[bp+4]       ;Get the input data.
+                mov     ax,[bp+4]               ;Get the input data.
                 xchg    ah,al
                 mov     ah,0
-                mov     dl,80           ;80 columnes in a row.
+                mov     dl,80                   ;80 columnes in a row.
                 mul     dl
                 mov     dx,[bp+4]
                 mov     dh,0
-                add     ax,dx           ;Plus column-number.
-                shl     ax,1            ;Video attribut.
-                mov     [bp+4],ax       ;Output to the stack.
+                add     ax,dx                   ;Plus column-number.
+                shl     ax,1                    ;Video attribute.
+                mov     [bp+4],ax               ;Output to the stack.
                 pop     dx ax
                 leave
                 ret
@@ -954,9 +954,9 @@ coordinate      endp
 ; 2. The task1 moves all the initialized balls.
 ;
 task1:          sti
-                test    alarm,80h       ;Task disabled?
-                jnz     task1           ;Yes. Exit.
-                lea     bx,ball01       ;No. Moving all the balls.
+                test    alarm,80h               ;Task disabled?
+                jnz     task1                   ;Yes. Exit.
+                lea     bx,ball01               ;No. Moving all the balls.
                 call    move_ball
                 lea     bx,ball02
                 call    move_ball
@@ -982,13 +982,13 @@ task1:          sti
                 call    move_ball
                 jmp     task1
 move_ball       proc    near
-                test    alarm,80h       ;Task disabled?
-                jz      mbb             ;No. We can begin.
-                ret                     ;Yes. Exit.
+                test    alarm,80h               ;Task disabled?
+                jz      mbb                     ;No. We can begin.
+                ret                             ;Yes. Exit.
 mbb:            push    ax cx dx di
-                test    [bx.present_ball],1;Is the ball present?
-                jnz     mb0             ;Yes.
-                jmp     move_ball_exit  ;No. Exit.
+                test    [bx.present_ball],1      ;Is the ball present?
+                jnz     mb0                      ;Yes.
+                jmp     move_ball_exit           ;No. Exit.
 mb0:            mov     ax,[bx.ball_coord]       ;Take current coordinate,
                 mov     dh,[bx.direction_row]    ;direction
                 mov     dl,[bx.direction_col]    ;and
@@ -998,17 +998,17 @@ mb0:            mov     ax,[bx.ball_coord]       ;Take current coordinate,
                 call    coordinate1
                 pop     di
                 cmp     byte ptr es:[di],0feh    ;Check only, if a ball has
-                je      ball_alarm               ;meeted "Spuhr"
+                je      ball_alarm               ;meeted Trace
                 cmp     byte ptr es:[di],02h     ;or the Face.
                 jne     mb00                     ;If so,
                 test    home_face,1              ;and the Face isn't at home,
                 jnz     ball_alarm               ;set alarm flag end exit.
-mb00:           mov     cx,0            ;Clear cx - changing flag.
-                push    bx              ;Save the structure adress.
-                push    [bx.ball_coord] ;Take the coordinate.
-                call    coordinate1     ;Calculate position in the
-                pop     bx              ;video memory.
-                pop     di              ;Restore structure adress.
+mb00:           mov     cx,0                    ;Clear cx - changing flag.
+                push    bx                      ;Save the structure adress.
+                push    [bx.ball_coord]         ;Take the coordinate.
+                call    coordinate1             ;Calculate position in the
+                pop     bx                      ;video memory.
+                pop     di                      ;Restore structure adress.
                 cmp     byte ptr es:[bx-2],0b2h  ;Is the border left?
                 jne     mb1                      ;No.
 l001:           mov     [di.direction_col],1     ;Else change direction,
@@ -1019,7 +1019,7 @@ mb1:            cmp     byte ptr es:[bx-2],2h    ;Or the Face?
                 test    home_face,1              ;Yes.But is it at home?
                 jnz     ball_alarm               ;No!
                 jmp     l001                     ;Yes. As well as border.
-l100:           cmp     byte ptr es:[bx-2],0feh  ;Or a "Spuhr"?
+l100:           cmp     byte ptr es:[bx-2],0feh  ;Or a Trace?
                 je      ball_alarm
 check_right:    cmp     byte ptr es:[bx+2],0b2h  ;Is the border right?
                 jne     mb2                      ;No.
@@ -1031,9 +1031,9 @@ mb2:            cmp     byte ptr es:[bx+2],2h    ;Or the Face?
                 test    home_face,1              ;Yes.But is it at home?
                 jnz     ball_alarm               ;No!
                 jmp     l002                     ;Yes. As well as border.
-ball_alarm:     mov     alarm,1                  ;****Exit point *****¿
-                jmp     move_ball_exit           ;****when alarm.*****Ù
-l101:           cmp     byte ptr es:[bx+2],0feh  ;Or a "Spuhr"?
+ball_alarm:     mov     alarm,1                  ;****Exit point *****Â¿
+                jmp     move_ball_exit           ;****when alarm.*****Ã™
+l101:           cmp     byte ptr es:[bx+2],0feh  ;Or a Trace?
                 je      ball_alarm
 check_down:     cmp     byte ptr es:[bx+160],0b2h;Is the border down?
                 jne     mb3                      ;No.
@@ -1045,7 +1045,7 @@ mb3:            cmp     byte ptr es:[bx+160],2h  ;Or the Face?
                 test    home_face,1              ;Yes.But is it at home?
                 jnz     ball_alarm               ;No!
                 jmp     l003                     ;Yes. As well as border.
-l102:           cmp     byte ptr es:[bx+160],0feh;Or a "Spuhr"?
+l102:           cmp     byte ptr es:[bx+160],0feh;Or a Trace?
                 je      ball_alarm
 check_up:       cmp     byte ptr es:[bx-160],0b2h;Is the border up?
                 jne     mb4                      ;No.
@@ -1057,7 +1057,7 @@ mb4:            cmp     byte ptr es:[bx-160],2h  ;Or the Face?
                 test    home_face,1              ;Yes.But is it at home?
                 jnz     ball_alarm               ;No!
                 jmp     l004                     ;Yes. As well as border.
-l103:           cmp     byte ptr es:[bx-160],0feh;Or a "Spuhr"?
+l103:           cmp     byte ptr es:[bx-160],0feh;Or a Trace?
                 je      ball_alarm
 ac:             test    cx,1                     ;Took change place?
                 jnz     mb8                      ;When changed - exit.
@@ -1180,7 +1180,7 @@ move_up         proc    near            ;Moves the Face up.
                 mov     dh,closed_symbol;Take the closed symbol.
                 cmp     dh,20h          ;Is a space closed?
                 jne     m1              ;No.
-                mov     dh,0feh         ;Write 'Spuhr'
+                mov     dh,0feh         ;Write Trace
 m1:             push    ax
                 call    coordinate2
                 pop     bx              ;In bx - video position.
@@ -1211,7 +1211,7 @@ move_down       proc    near            ;Moves the Face down.
                 mov     dh,closed_symbol;Take the closed symbol.
                 cmp     dh,20h          ;Is a space closed?
                 jne     m2              ;No.
-                mov     dh,0feh         ;Write 'Spuhr'
+                mov     dh,0feh         ;Write Trace
 m2:             push    ax
                 call    coordinate2
                 pop     bx              ;In bx - video position.
@@ -1242,7 +1242,7 @@ move_left       proc    near            ;Moves the Face left.
                 mov     dh,closed_symbol;Take the closed symbol.
                 cmp     dh,20h          ;Is a space closed?
                 jne     m3              ;No.
-                mov     dh,0feh         ;Write 'Spuhr'
+                mov     dh,0feh         ;Write Trace
 m3:             push    ax
                 call    coordinate2
                 pop     bx              ;In bx - video position.
@@ -1273,7 +1273,7 @@ move_right      proc    near            ;Moves the Face right.
                 mov     dh,closed_symbol;Take the closed symbol.
                 cmp     dh,20h          ;Is a space closed?
                 jne     m4              ;No.
-                mov     dh,0feh         ;Write 'Spuhr'
+                mov     dh,0feh         ;Write Trace
 m4:             push    ax
                 call    coordinate2
                 pop     bx              ;In bx - video position.
@@ -1364,3 +1364,4 @@ start           endp
 cseg_size=$-cseg
 cseg            ends
                 end     start
+
