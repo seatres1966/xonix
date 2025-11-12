@@ -212,10 +212,7 @@ info            db      '   The program XONIX is the demonstration program '
                 db      '   Next level has one ball more.',13,10
                 db      '   There are 11 levels '
                 db      '(the game begins from 2th level).',13,10,10
-                db      '   Written by Igor Zirelson, with '
-                db      'Borland Turbo Assembler 3.0.',13,10
-                db      '   (C) Computer Research, 1996. '
-                db      'All Rights Reserved.',13,10,10,10,10
+                db      '   Written with Borland Turbo Assembler',13,10
                 db      '           Press any key to play the game...$'
 level           db      'Current level:'
 sublevel        db      'Sublevel:'
@@ -1364,4 +1361,5 @@ start           endp
 cseg_size=$-cseg
 cseg            ends
                 end     start
+
 
